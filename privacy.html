@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | 釣りログ - TSURI LOG</title>
+<meta name="description" content="釣果記録アプリ 釣りログ - TSURI LOG のプライバシーポリシー。収集する情報、利用目的、第三者提供についてご説明します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2b36;          /* 墨 */
+  --deep:#0a1f2e;         /* 深海 */
+  --tide:#14486b;         /* 群青 */
+  --dawn:#f2a03d;         /* 曙 — 朝まずめ */
+  --mist:#eef2f4;         /* 靄 */
+  --paper:#fcfcfa;
+  --line:#d8e0e4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.9;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+header{
+  background:linear-gradient(160deg,var(--deep) 0%,var(--tide) 100%);
+  color:#fff;
+  padding:64px 24px 56px;
+  position:relative;
+  overflow:hidden;
+}
+/* 等深線 — 水深のモチーフ */
+header::before{
+  content:"";
+  position:absolute;
+  right:-120px; top:-160px;
+  width:480px; height:480px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 0 0 60px transparent, inset 0 0 0 1px transparent;
+}
+header::after{
+  content:"";
+  position:absolute;
+  right:-40px; top:-80px;
+  width:320px; height:320px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.10);
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.brand{
+  font-family:"Shippori Mincho",serif;
+  letter-spacing:.35em;
+  font-size:13px;
+  color:var(--dawn);
+  margin-bottom:14px;
+}
+h1{
+  font-family:"Shippori Mincho",serif;
+  font-weight:700;
+  font-size:clamp(26px,5vw,34px);
+  letter-spacing:.06em;
+}
+.updated{margin-top:14px;font-size:13px;color:rgba(255,255,255,.65)}
+main{max-width:720px;margin:0 auto;padding:48px 24px 80px}
+.lead{color:#43596a;margin-bottom:40px}
+section{margin-bottom:44px}
+h2{
+  font-family:"Shippori Mincho",serif;
+  font-size:20px;
+  letter-spacing:.05em;
+  padding-left:16px;
+  border-left:3px solid var(--dawn);
+  margin-bottom:16px;
+  color:var(--deep);
+}
+h3{font-size:16px;margin:20px 0 8px;color:var(--tide)}
+p{margin-bottom:12px}
+ul{padding-left:1.4em;margin-bottom:12px}
+li{margin-bottom:6px}
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+  margin:16px 0;
+  background:#fff;
+}
+th,td{
+  border:1px solid var(--line);
+  padding:10px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:var(--mist);font-weight:700;white-space:nowrap}
+.note{
+  background:var(--mist);
+  border-radius:6px;
+  padding:16px 20px;
+  font-size:14px;
+  color:#43596a;
+}
+a{color:var(--tide);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--dawn);outline-offset:2px}
+footer{
+  border-top:1px solid var(--line);
+  padding:32px 24px 48px;
+  text-align:center;
+  font-size:13px;
+  color:#7a8a95;
+}
+footer .mark{
+  font-family:"Shippori Mincho",serif;
+  letter-spacing:.3em;
+  color:var(--tide);
+  margin-bottom:6px;
+}
+@media(max-width:480px){
+  body{font-size:15px}
+  table{font-size:13px}
+  th,td{padding:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">TSURI LOG</div>
+    <h1>プライバシーポリシー</h1>
+    <p class="updated">制定日：2026年7月9日</p>
+  </div>
+</header>
+
+<main>
+  <p class="lead">
+    釣りログ - TSURI LOG（以下「本アプリ」）の運営者（以下「運営者」）は、本アプリにおけるユーザーの個人情報およびそれに準ずる情報（以下「利用者情報」）の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。
+  </p>
+
+  <section>
+    <h2>1. 収集する情報と利用目的</h2>
+    <p>本アプリは、以下の利用者情報を取得し、それぞれの目的のために利用します。</p>
+    <table>
+      <tr><th>情報の種類</th><th>取得方法</th><th>利用目的</th></tr>
+      <tr>
+        <td>位置情報（おおよその位置・正確な位置）</td>
+        <td>端末のGPS等（ユーザーの許可時のみ）</td>
+        <td>釣行地点の記録、釣り場マップ表示、周辺の天気情報の取得</td>
+      </tr>
+      <tr>
+        <td>カメラ・写真</td>
+        <td>端末のカメラ、フォトライブラリ（ユーザーの許可時のみ）</td>
+        <td>釣果写真の記録・保存、AIによる魚種認識</td>
+      </tr>
+      <tr>
+        <td>釣果記録データ（魚種・サイズ・日時・タックル情報等）</td>
+        <td>ユーザーによる入力</td>
+        <td>釣果履歴の記録、統計・分析機能の提供</td>
+      </tr>
+      <tr>
+        <td>広告識別子（Advertising ID）</td>
+        <td>端末から自動取得</td>
+        <td>広告の配信・計測（Google AdMob）</td>
+      </tr>
+      <tr>
+        <td>アプリの利用状況・診断情報</td>
+        <td>自動取得</td>
+        <td>不具合の解析、アプリ品質の改善</td>
+      </tr>
+      <tr>
+        <td>購入情報（プレミアムプラン）</td>
+        <td>Google Play課金システム</td>
+        <td>有料プランの提供・管理。クレジットカード番号等を運営者が取得することはありません</td>
+      </tr>
+    </table>
+    <div class="note">
+      位置情報・カメラ・写真へのアクセスは、いずれもユーザーが明示的に許可した場合にのみ行われます。許可しない場合でも、該当機能を除きアプリをご利用いただけます。許可は端末の設定からいつでも変更できます。
+    </div>
+  </section>
+
+  <section>
+    <h2>2. 第三者提供・外部送信</h2>
+    <p>運営者は、法令に基づく場合を除き、ユーザーの同意なく利用者情報を第三者に提供しません。ただし、本アプリは機能の提供のために以下の外部サービスを利用しており、各サービスに対して情報が送信されることがあります。</p>
+    <h3>利用している外部サービス</h3>
+    <ul>
+      <li><strong>Google AdMob</strong>（広告配信）— <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+      <li><strong>Google Maps Platform</strong>（地図表示）— <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+      <li><strong>Google Play 課金サービス</strong>（アプリ内購入）</li>
+      <li><strong>天気情報API</strong>（気象データの取得。おおよその位置情報が送信されます）</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. データの保存と削除</h2>
+    <p>釣果記録データは原則として端末内に保存されます。ユーザーは、アプリ内の操作により記録をいつでも削除できます。アプリをアンインストールした場合、端末内のデータは削除されます。</p>
+    <p>データの削除に関するご要望は、下記のお問い合わせ先までご連絡ください。合理的な期間内に対応します。</p>
+  </section>
+
+  <section>
+    <h2>4. 広告について</h2>
+    <p>本アプリは、第三者配信の広告サービス「Google AdMob」を利用しています。広告配信事業者は、ユーザーの興味に応じた広告を表示するために、広告識別子等の情報を使用することがあります。パーソナライズ広告は、端末の設定（設定 &gt; Google &gt; 広告）から無効化できます。</p>
+  </section>
+
+  <section>
+    <h2>5. 安全管理措置</h2>
+    <p>運営者は、利用者情報の漏えい、滅失または毀損の防止その他の安全管理のために、必要かつ適切な措置を講じます。外部サービスとの通信は暗号化された経路（HTTPS）で行われます。</p>
+  </section>
+
+  <section>
+    <h2>6. 未成年者の利用</h2>
+    <p>本アプリは13歳未満の児童を対象としていません。13歳未満の方が利用する場合は、保護者の同意のもとでご利用ください。</p>
+  </section>
+
+  <section>
+    <h2>7. 本ポリシーの変更</h2>
+    <p>運営者は、法令の変更や機能の追加等に応じて、本ポリシーを変更することがあります。重要な変更を行う場合は、アプリ内またはストア掲載ページにて告知します。</p>
+  </section>
+
+  <section>
+    <h2>8. お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、以下の窓口までお願いします。</p>
+    <div class="note">
+      運営者：<strong>ログスタジオ</strong><br>
+      連絡先：<strong>logstudio0711@gmail.com</strong>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="mark">TSURI LOG</div>
+  <div>&copy; 2026 釣りログ - TSURI LOG</div>
+</footer>
+
+</body>
+</html>
